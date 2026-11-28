@@ -3,13 +3,21 @@
 <!-- Banner estilo terminal -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:00ff41&height=180&section=header&text=joaz0%40github:~%24&fontSize=42&fontColor=00ff41&fontAlignY=38&desc=Infraestrutura%20de%20TI%20%7C%20Desenvolvimento%20%7C%20IA%20Local&descAlignY=62&descColor=c9d1d9" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Assistente+de+Infraestrutura+%40+Univ%C3%A1s+(FUVS);T%C3%A9cnico+em+Desenvolvimento+de+Sistemas+%26+Redes;Construindo+aplica%C3%A7%C3%B5es+Web%2C+automa%C3%A7%C3%B5es+e+workflows+RAG)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=680&lines=Assistente+de+Infraestrutura+%40+Univ%C3%A1s+(FUVS);T%C3%A9cnico+em+Desenvolvimento+de+Sistemas+%26+Redes;Construindo+aplica%C3%A7%C3%B5es+Web%2C+automa%C3%A7%C3%B5es+e+workflows+RAG)](https://git.io/typing-svg)
 
 <br/>
 
+<!-- Links Principais -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://linkedin.com/in/joaz-rodrigues)
 [![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:joazrodrigues21@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/joaz0)
+
+<br/>
+
+<!-- Telemetria nativa (nunca cai por rate-limit) -->
+![Repos](https://img.shields.io/github/repositories/joaz0?style=flat-square&color=00FF41&labelColor=0D1117&label=repos)
+![Followers](https://img.shields.io/github/followers/joaz0?style=flat-square&color=00FF41&labelColor=0D1117&label=followers)
+![Last Commit](https://img.shields.io/github/last-commit/joaz0/joaz0?style=flat-square&color=00FF41&labelColor=0D1117&label=profile%20update)
 
 </div>
 
@@ -36,7 +44,8 @@ foco:
 
 ```log
 [2026 - Atual] Assistente de Infraestrutura Escolar @ Univás (FUVS)
-               └─ Suporte operacional, ambientes de sala, redes e sistemas internos.
+               ├─ Suporte operacional, ambientes de sala, redes e sistemas institucionais.
+               └─ Gestão de demandas técnicas, automação de rotinas e atendimento ao usuário.
 
 [Anterior]     Estagiário de TI @ IFSULDEMINAS
                └─ Suporte técnico, manutenção de infraestrutura e sistemas acadêmicos.
@@ -77,10 +86,30 @@ foco:
 
 ### `> cat ./projetos_em_destaque.md`
 
-| Projeto | Stack | Status | Descrição |
-| :--- | :--- | :--- | :--- |
-| **[Smart Calendar](https://github.com/joaz0)** | `Node.js` • `PostgreSQL` • `Cloud` | `Deploy` | Aplicação web full-stack para organização de agendas, tarefas e rotinas com persistência em banco relacional. |
-| **[Local AI & RAG Lab](https://github.com/joaz0)** | `Python` • `FAISS` • `Ollama` • `Docker` | `R&D` | Pipelines locais de busca semântica (RAG), indexação vetorial e roteamento de modelos sem dependência de nuvem. |
+| Projeto | Stack | Status | Arquitetura & Objetivo | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **Smart Calendar** | `Node.js` • `PostgreSQL` • `Cloud` | `Deploy` | Aplicação full-stack para organização de agendas, rotinas e tarefas com persistência relacional e deploy em nuvem. | [Repo](https://github.com/joaz0) |
+| **BerryHealth AI** | `Node.js` • `Sequelize` • `SQLite` • `EJS` | `Dev` | Sistema web modular em padrão MVC focado em estruturação de dados e acompanhamento. | [Repo](https://github.com/joaz0) |
+| **Local AI & RAG Lab** | `Python` • `FAISS` • `Ollama` • `Docker` | `R&D` | Pipelines locais de busca semântica (RAG), indexação vetorial e roteamento de LLMs sem dependência de nuvem. | [Repo](https://github.com/joaz0) |
+
+---
+
+### `> cat ./filosofia_e_workflow.json`
+
+```json
+{
+  "principios": [
+    "Local-first & propriedade total sobre os dados",
+    "Automação prática para eliminar tarefas repetitivas",
+    "Código limpo, documentado e fácil de manter"
+  ],
+  "ambiente": {
+    "containers": "Docker & Docker Compose",
+    "ia_local": "Ollama + FAISS + Sentence-Transformers",
+    "documentacao": "Markdown & Obsidian"
+  }
+}
+```
 
 ---
 
@@ -109,8 +138,8 @@ foco:
 
 <div align="center">
 
----
-
 *“Simplicidade, controle de dados e código que resolve problemas reais.”*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:00ff41&height=100&section=footer" width="100%" />
 
 </div>
