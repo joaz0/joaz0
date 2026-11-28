@@ -80,7 +80,6 @@ foco:
 | Projeto | Stack | Descrição |
 | :--- | :--- | :--- |
 | **[Smart Calendar](https://github.com/joaz0)** | `Node.js` • `PostgreSQL` • `Cloud` | Aplicação web full-stack para organização de agendas, tarefas e rotinas com persistência em banco relacional. |
-| **[BerryHealth AI](https://github.com/joaz0)** | `Node.js` • `Sequelize` • `SQLite` • `EJS` | Sistema web modular focado em organização de dados e acompanhamento com arquitetura MVC. |
 | **[Local AI & RAG Lab](https://github.com/joaz0)** | `Python` • `FAISS` • `Ollama` • `Docker` | Pipelines locais de busca semântica (RAG), indexação vetorial e roteamento de modelos sem dependência de nuvem. |
 
 ---
