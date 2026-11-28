@@ -1,51 +1,114 @@
-##                   <p  align="center">----------------------------------------<br> Hello World, I'am Joaz ![](https://komarev.com/ghpvc/?username=joaz0&color=red) <br>----------------------------------------<br> </p>
-
-
-## Sobre Mim
-### Olá! Meu nome é Joaz, sou um entusiasta da tecnologia e apaixonado por desenvolvimento de software. Atualmente, estou focado em aprender mais. Adoro resolver problemas e criar soluções inovadoras!
-
-
-
-<img src="https://i.pinimg.com/originals/c8/88/ec/c888ec0f20ad324bf182d51dbe767611.gif" alt="">
-
-## GitHub Stats
-
-<div align="center">    
-
-  <img src="https://github-readme-stats.vercel.app/api/?joaz0&layout=compact&theme=github_dark_dimmed&show_icons=true&hide_border=true" alt="GitHub Stats"/>                
-
-</div>
-
 <div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/joaz0&layout=compact&langs_count=10&theme=github_dark_dimmed&include_all_commits=true&hide_border=true" alt="Top Languages" />  
 
-</div>
+<!-- Banner estilo terminal -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:00ff41&height=180&section=header&text=joaz0%40github:~%24&fontSize=42&fontColor=00ff41&fontAlignY=38&desc=Infraestrutura%20de%20TI%20%7C%20Desenvolvimento%20%7C%20IA%20Local&descAlignY=62&descColor=c9d1d9" width="100%" />
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Assistente+de+Infraestrutura+%40+Univ%C3%A1s+(FUVS);T%C3%A9cnico+em+Desenvolvimento+de+Sistemas+%26+Redes;Construindo+aplica%C3%A7%C3%B5es+Web%2C+automa%C3%A7%C3%B5es+e+workflows+RAG)](https://git.io/typing-svg)
 
-## Skills
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="40" alt="angular logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" altura="40" alt="logo-tipo tipográfico" />  
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
-</div>
 <br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://linkedin.com/in/joaz-rodrigues)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:joazrodrigues21@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/joaz0)
+
+</div>
+
+---
+
+### `> whoami`
+
+```yaml
+nome: "Joaz Rodrigues"
+localizacao: "Pouso Alegre, MG - Brasil"
+atuacao_atual: "Assistente de Infraestrutura Escolar @ Univás (FUVS)"
+formacao_tecnica:
+  - "Técnico em Desenvolvimento de Sistemas - Senac"
+  - "Técnico em Redes de Computadores - Senac"
+foco:
+  - "Infraestrutura de TI, redes e suporte operacional"
+  - "Desenvolvimento Web Full-Stack (Node.js / Python)"
+  - "IA Local, RAG e ferramentas local-first"
+```
+
+---
+
+### `> history | grep "experiencia"`
+
+```log
+[2026 - Atual] Assistente de Infraestrutura Escolar @ Univás (FUVS)
+               └─ Suporte operacional, ambientes de sala, redes e sistemas internos.
+
+[Anterior]     Estagiário de TI @ IFSULDEMINAS
+               └─ Suporte técnico, manutenção de infraestrutura e sistemas acadêmicos.
+```
+
+---
+
+### `> ls ./conhecimentos`
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h4>💻 Desenvolvimento & Dados</h4>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+        <img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=339933" />
+        <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
+        <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26" />
+        <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6" />
+        <img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=003B57" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" />
+      </p>
+    </td>
+    <td valign="top" width="50%">
+      <h4>🛠️ Infraestrutura, Containers & IA Local</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624" />
+        <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" />
+        <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032" />
+        <img src="https://img.shields.io/badge/Ollama-0D1117?style=flat-square&logo=ollama&logoColor=FFFFFF" />
+        <img src="https://img.shields.io/badge/Obsidian-0D1117?style=flat-square&logo=obsidian&logoColor=7C3AED" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `> cat ./projetos_em_destaque.md`
+
+| Projeto | Stack | Descrição |
+| :--- | :--- | :--- |
+| **[Smart Calendar](https://github.com/joaz0)** | `Node.js` • `PostgreSQL` • `Cloud` | Aplicação web full-stack para organização de agendas, tarefas e rotinas com persistência em banco relacional. |
+| **[BerryHealth AI](https://github.com/joaz0)** | `Node.js` • `Sequelize` • `SQLite` • `EJS` | Sistema web modular focado em organização de dados e acompanhamento com arquitetura MVC. |
+| **[Local AI & RAG Lab](https://github.com/joaz0)** | `Python` • `FAISS` • `Ollama` • `Docker` | Pipelines locais de busca semântica (RAG), indexação vetorial e roteamento de modelos sem dependência de nuvem. |
+
+---
+
+### `> top -u joaz0`
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=joaz0&show_icons=true&theme=matrix&bg_color=0d1117&border_color=00ff41&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&hide_rank=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaz0&layout=compact&theme=matrix&bg_color=0d1117&border_color=00ff41&title_color=00ff41&text_color=c9d1d9" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joaz0&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=false&border_color=30363d" width="100%" />
+</div>
+
+---
+
+### `> ./status.sh`
+
+```text
+[✔] Foco em aprendizado contínuo e construção de projetos práticos
+[✔] Experiência real em ambiente de TI, redes e suporte de infraestrutura
+[✔] Aberto a conexões, colaborações e oportunidades na área de Tecnologia
+```
+
+<div align="center">
 
 
 
@@ -55,12 +118,9 @@
   ![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)
 </div>
 
-## Contact Me
-<div align="center">
-  <a href="mailto:joazrodrigues21@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" width="100" alt="Gmail">
-  </a>
-  <a href="https://www.linkedin.com/in/seu-usuario-linkedin">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30" width="100" alt="LinkedIn">
-  </a>
+---
+
+*“Simplicidade, controle de dados e código que resolve problemas reais.”*
+
+
 </div>
