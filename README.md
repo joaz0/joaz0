@@ -56,7 +56,7 @@ foco:
         <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
         <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26" />
         <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6" />
-        <img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=003B57" />
+        <img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=0F80CC" />
         <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" />
       </p>
     </td>
@@ -77,10 +77,10 @@ foco:
 
 ### `> cat ./projetos_em_destaque.md`
 
-| Projeto | Stack | Descrição |
-| :--- | :--- | :--- |
-| **[Smart Calendar](https://github.com/joaz0)** | `Node.js` • `PostgreSQL` • `Cloud` | Aplicação web full-stack para organização de agendas, tarefas e rotinas com persistência em banco relacional. |
-| **[Local AI & RAG Lab](https://github.com/joaz0)** | `Python` • `FAISS` • `Ollama` • `Docker` | Pipelines locais de busca semântica (RAG), indexação vetorial e roteamento de modelos sem dependência de nuvem. |
+| Projeto | Stack | Status | Descrição |
+| :--- | :--- | :--- | :--- |
+| **[Smart Calendar](https://github.com/joaz0)** | `Node.js` • `PostgreSQL` • `Cloud` | `Deploy` | Aplicação web full-stack para organização de agendas, tarefas e rotinas com persistência em banco relacional. |
+| **[Local AI & RAG Lab](https://github.com/joaz0)** | `Python` • `FAISS` • `Ollama` • `Docker` | `R&D` | Pipelines locais de busca semântica (RAG), indexação vetorial e roteamento de modelos sem dependência de nuvem. |
 
 ---
 
@@ -109,17 +109,8 @@ foco:
 
 <div align="center">
 
-
-
-<div align="center">
-  ## 🐍 Minhas Contribuições  
-
-  ![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)
-</div>
-
 ---
 
 *“Simplicidade, controle de dados e código que resolve problemas reais.”*
-
 
 </div>
