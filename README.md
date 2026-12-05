@@ -88,7 +88,7 @@ foco:
 
 | Projeto | Stack | Status | Arquitetura & Objetivo | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **Smart Calendar** | `Node.js` • `PostgreSQL` • `Cloud` | `Deploy` | Aplicação full-stack para organização de agendas, rotinas e tarefas com persistência relacional e deploy em nuvem. | [Repo](https://github.com/joaz0/smartcalendar) |
+| **Smart Calendar** | `Node.js` • `PostgreSQL` • `Cloud` | `Deploy` | Aplicação full-stack para organização de agendas, rotinas e tarefas com persistência relacional e deploy em nuvem. | [Repo](https://github.com/joaz0/Smart_calendar) |
 | **Local AI & RAG Lab** | `Python` • `FAISS` • `Ollama` • `Docker` | `R&D` | Pipelines locais de busca semântica (RAG), indexação vetorial e roteamento de LLMs sem dependência de nuvem. | [Repo](https://github.com/joaz0) |
 
 ---
